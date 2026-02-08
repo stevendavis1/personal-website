@@ -4,6 +4,20 @@
 *.tfstate.backup
 *.tfplan
 .terraform.lock.hcl
+terraform.tfvars
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Backend
+__pycache__/
+*.pyc
+venv/
+.env
+.env.*
+!.env.development
+!.env.production
 
 # OS
 .DS_Store

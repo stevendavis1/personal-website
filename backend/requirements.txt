@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+mangum
+pydantic[email]
+pydantic-settings
+boto3
+python-jose[cryptography]
+httpx
